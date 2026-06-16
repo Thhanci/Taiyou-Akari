@@ -1,0 +1,686 @@
+fileFormatVersion: 2
+guid: d7502e45d8bec0243a63620efba4eb01
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1563fac191c1c9b4f9d57b995cb63fc9
+      internalID: -1598750870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 100
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef97ab27de1683429cd49eed409aa7e
+      internalID: -623304015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef5b602999e48b849ae06c59100c28e0
+      internalID: -770098797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 100
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4bff8c59cad3b41a446e38287fa47b
+      internalID: -311334462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 80
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcba35dae1997f3469368fb0c1a067ce
+      internalID: 1803913363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_5
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 80
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c576d9d8aa5b749afcd44385ead855
+      internalID: 1365268107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 80
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6546b8f28c7b2e4fb8ad01dddc4c5ea
+      internalID: 676042530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 60
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c255459b5400e1945a2c5175df86e935
+      internalID: -1172283651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 60
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9308a593415eb439020cf2592c4aec
+      internalID: -445025663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 60
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b68ec65a2a3064c8bb8b9f823ddc71
+      internalID: 827071131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 60
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20ff76289d0a22468468b6519c3ff35
+      internalID: 1888525300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 60
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 285e669ca4f76054c80d062a8ab56fae
+      internalID: 2144602564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move2
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 40
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a30e3de5fa909f4f832051b69ff9c69
+      internalID: 595501008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 40
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630fddc2b3a2b23419315a4832125827
+      internalID: 1186419635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 40
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d735de605885d4099e4d5ec8ed6831
+      internalID: 1341406197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 20
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41fcdb94dfe8594abf1f52c64ca5614
+      internalID: -976443066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 20
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df1cd4275af87e498d5a6b213511c59
+      internalID: 359642230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 20
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e9893e8ddc6fe2428c22d88a41f1195
+      internalID: -265411288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_18
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 20
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b43fbed6b3038049be9369a61eef8bd
+      internalID: -721058723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_19
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 20
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db890c38773da084daad320bb415a267
+      internalID: 1949408308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_20
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 20
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3f18d8cbc5a064a94a3802047dd8ea
+      internalID: -1111750532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_21
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 20
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd16ed25a2598294588aa5fbfedff8cb
+      internalID: 398260261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_22
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 20
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 774498a20098a564b8ffa7ecdbee5aa8
+      internalID: 306761609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_23
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 20
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2f70e558483984f9d9f6a7212dda85
+      internalID: 1817038942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac3fcf6124e378545a5286e2152ee17a
+      internalID: 1415689392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3882423920da9724d95d2ae0c29c3135
+      internalID: -1789427232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_0: -1598750870
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_1: -623304015
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_13: 1186419635
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_14: 1341406197
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_15: -976443066
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_16: 359642230
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_17: -265411288
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_18: -721058723
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_19: 1949408308
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_2: -770098797
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_20: -1111750532
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_21: 398260261
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_22: 306761609
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_23: 1817038942
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_24: 1415689392
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_25: -1789427232
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_3: -311334462
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_5: 1365268107
+      Saturn - Nanatsu Kaze no Shima Monogatari (JPN) - Insects - Cake Insect(3)_6: 676042530
+      idle0: 1803913363
+      idle1: -1172283651
+      idle2: -445025663
+      idle3: 827071131
+      idle4: 1888525300
+      move: 2144602564
+      move2: 595501008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

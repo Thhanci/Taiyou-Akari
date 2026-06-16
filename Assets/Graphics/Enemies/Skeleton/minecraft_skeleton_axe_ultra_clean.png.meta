@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: b62f94f39015c3d40bee1b893e883fb4
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 955
+        width: 100
+        height: 144
+      alignment: 9
+      pivot: {x: 0.69837356, y: 0.48747593}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fba2fd22c91bc45800073e46a49878
+      internalID: 1015189828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 954
+        width: 97
+        height: 145
+      alignment: 9
+      pivot: {x: 0.741692, y: 0.49999917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c09da11745b8549883689e34d7d825
+      internalID: -1613050712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 955
+        width: 83
+        height: 156
+      alignment: 9
+      pivot: {x: 0.61950207, y: 0.48843932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4fcf2374d07a214687d3566a173ed8d
+      internalID: 817477794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 955
+        width: 73
+        height: 168
+      alignment: 9
+      pivot: {x: 0.6605764, y: 0.48926508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f6a5049217fbb449b8224c8833cc4b8
+      internalID: 764647459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 953
+        width: 66
+        height: 198
+      alignment: 9
+      pivot: {x: 0.6639451, y: 0.4089189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492068c74d9d24f46b5064c7a9096cfb
+      internalID: 1196930292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_5
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1072
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7796bdba4a2dd2545bdc5cd60b6b5fe0
+      internalID: 321476078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 953
+        width: 69
+        height: 207
+      alignment: 9
+      pivot: {x: 0.57840896, y: 0.3475389}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b55c53f90139ff45865d89fd837296d
+      internalID: -1028564514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_7
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 953
+        width: 120
+        height: 185
+      alignment: 9
+      pivot: {x: 0.3872874, y: 0.33428195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 615a64651853e7642bb373e53bdf0ef2
+      internalID: -762049634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_8
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 934
+        width: 126
+        height: 194
+      alignment: 9
+      pivot: {x: 0.4928429, y: 0.3233784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf56dd3f91cee845b95f690e92e6121
+      internalID: -1638079746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_9
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 966
+        width: 178
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d70ccb2d5d73342b3f624c73f88d34
+      internalID: -1696112259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_10
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 961
+        width: 78
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2fb2173dac2fb64d8c01da192caad8b
+      internalID: -113211284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_11
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 953
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a476e4746e2d94145b1d5843fcdd1e65
+      internalID: 1522501794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_12
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 892
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed1f0440583b4649b6431917f6c5070
+      internalID: -2133800125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_13
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 691
+        width: 100
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4628a3e2ce945549acb191506412436
+      internalID: 1160595040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_14
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 827
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b117de80c0add74796b7833ae436008
+      internalID: 1839362376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_15
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 688
+        width: 79
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e91fc9a03f740174f9b14aca4ff0157d
+      internalID: 1737570914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_16
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 689
+        width: 68
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d468eef61f3f944931225cbea74478
+      internalID: -1046987207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_17
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 689
+        width: 62
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acb4e163840d87340b73a1dc7c0fecb1
+      internalID: 990694733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_18
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 691
+        width: 65
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396e4c3042697654f837710ebb331ee7
+      internalID: -532772381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_19
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 689
+        width: 118
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302e976389ad691488988bb96fe095a8
+      internalID: 1668376969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_20
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 671
+        width: 122
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe754ae101fb1a4fa5c85ce27705d6a
+      internalID: -1808784197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 700
+        width: 184
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ffb9c0ebfe02f40ab7172c858daa91
+      internalID: 1139478754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_22
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 691
+        width: 96
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c37456a27558064eae800df39225f52
+      internalID: 1105503520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_23
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 799
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 114593c4946813140b4cd7eb6be17909
+      internalID: -305180526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_24
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 701
+        width: 78
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289ec35262567e24b918f5a2fda15a64
+      internalID: -1180323724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_25
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 683
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8724ab771c8f74aab27dc82af6ea45
+      internalID: 1257381549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_26
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 470
+        width: 110
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81671087bd0c1ad4eb3aaeacd26c9d13
+      internalID: -761211704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_27
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 473
+        width: 106
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff8c9e1f711f7942b60cbfbb6b1394f
+      internalID: 1976623769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_28
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 471
+        width: 108
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f798268f666335947be2a9978d7c7638
+      internalID: -2006256970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_29
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 471
+        width: 102
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33d9a5108abcc446b70020773db00c2
+      internalID: -159544625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_30
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 473
+        width: 108
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3013a2519f63840a49d361bd3fb0e5
+      internalID: 160687169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_31
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 473
+        width: 108
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0332602cc2139b44abe257f0258013cc
+      internalID: -9721268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_32
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 472
+        width: 105
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048c8ac42319fb640b4848218f391974
+      internalID: 600512714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_33
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 279
+        width: 94
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aac8eddf91a3ce44bc3d042d6365f20
+      internalID: 410008519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_34
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 277
+        width: 90
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55179275c4a32664ba5ed6476e53859f
+      internalID: -735072180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_35
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 275
+        width: 94
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82a16188fea64a4a97512b5d7dc6141
+      internalID: -1512185727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_36
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 412
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5826368ce82cf114b975f5c7510813c9
+      internalID: 106491821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_37
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 275
+        width: 97
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d5d6f74c1574442ac0db6ccb3ef108
+      internalID: -393302125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_38
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 275
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d7d12fa6971ce42b26f51cf91c382f
+      internalID: 1727319785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_39
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 277
+        width: 89
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb1c66049ef1324fbd2c65ce4088d57
+      internalID: -472920763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 279
+        width: 93
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28746ec4dcec11049b41cf0e8bbcc108
+      internalID: 920567954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_41
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 326
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9391adfdeaad53e44bb8249c844afc58
+      internalID: 910565623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_42
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 276
+        width: 93
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 159339c4d0525084eb74571e78fb01be
+      internalID: -789924463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_43
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 276
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31362961a8a6c224889672d5a2025ed4
+      internalID: -822456521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_44
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 63
+        width: 108
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb510bea8769624892bc88cd1c2018f
+      internalID: 1189774841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_45
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 225
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93857040200b2984fac16ee07f83cd63
+      internalID: 1818337011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_46
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 64
+        width: 109
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9784ac21f14d9cc48b410c7789d902db
+      internalID: -2125778470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_47
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 225
+        width: 38
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d86548497b54fe846a001d830e71840e
+      internalID: -726852800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_48
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 64
+        width: 110
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe41c04165df28f41b372519045b2e87
+      internalID: 166182144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_49
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 220
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac6a3058c3685d4bad28c3a96fb60fd
+      internalID: 1456491855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_50
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 69
+        width: 151
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5e68dbd26f65544a2945f84f1f4a1a
+      internalID: -1116881620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_51
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 149
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6842587f314459549816cbfd9558dd62
+      internalID: 698023721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_52
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 70
+        width: 118
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e322aefe0bbf95c4fb78c42115652886
+      internalID: 1443892092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_53
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 78
+        width: 101
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019cc3a5e304dd449a8f78906ba6a011
+      internalID: 2131413125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_54
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 105
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39caa8d812606e845912643093a8c899
+      internalID: 1367178102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_55
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 90
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8216791fffbe85046a7eb67cd2106cc0
+      internalID: -593132188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_56
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 73
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00dfa98ee1c9f843bbe49a1f6f9707b
+      internalID: -434177177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_57
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 76
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102367f518fc0594cb34b1dd5cb404bc
+      internalID: 380172645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_58
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 98
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7157662454a327458b225f2338f3b53
+      internalID: 898072944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_59
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 99
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8340e6aef6ae94a4292fd8e512655f94
+      internalID: -1173870300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_ultra_clean_60
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 86
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff004c85f099614b89e9f704c79a7ab
+      internalID: -2076529459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      minecraft_skeleton_axe_ultra_clean_0: 1015189828
+      minecraft_skeleton_axe_ultra_clean_1: -1613050712
+      minecraft_skeleton_axe_ultra_clean_10: -113211284
+      minecraft_skeleton_axe_ultra_clean_11: 1522501794
+      minecraft_skeleton_axe_ultra_clean_12: -2133800125
+      minecraft_skeleton_axe_ultra_clean_13: 1160595040
+      minecraft_skeleton_axe_ultra_clean_14: 1839362376
+      minecraft_skeleton_axe_ultra_clean_15: 1737570914
+      minecraft_skeleton_axe_ultra_clean_16: -1046987207
+      minecraft_skeleton_axe_ultra_clean_17: 990694733
+      minecraft_skeleton_axe_ultra_clean_18: -532772381
+      minecraft_skeleton_axe_ultra_clean_19: 1668376969
+      minecraft_skeleton_axe_ultra_clean_2: 817477794
+      minecraft_skeleton_axe_ultra_clean_20: -1808784197
+      minecraft_skeleton_axe_ultra_clean_21: 1139478754
+      minecraft_skeleton_axe_ultra_clean_22: 1105503520
+      minecraft_skeleton_axe_ultra_clean_23: -305180526
+      minecraft_skeleton_axe_ultra_clean_24: -1180323724
+      minecraft_skeleton_axe_ultra_clean_25: 1257381549
+      minecraft_skeleton_axe_ultra_clean_26: -761211704
+      minecraft_skeleton_axe_ultra_clean_27: 1976623769
+      minecraft_skeleton_axe_ultra_clean_28: -2006256970
+      minecraft_skeleton_axe_ultra_clean_29: -159544625
+      minecraft_skeleton_axe_ultra_clean_3: 764647459
+      minecraft_skeleton_axe_ultra_clean_30: 160687169
+      minecraft_skeleton_axe_ultra_clean_31: -9721268
+      minecraft_skeleton_axe_ultra_clean_32: 600512714
+      minecraft_skeleton_axe_ultra_clean_33: 410008519
+      minecraft_skeleton_axe_ultra_clean_34: -735072180
+      minecraft_skeleton_axe_ultra_clean_35: -1512185727
+      minecraft_skeleton_axe_ultra_clean_36: 106491821
+      minecraft_skeleton_axe_ultra_clean_37: -393302125
+      minecraft_skeleton_axe_ultra_clean_38: 1727319785
+      minecraft_skeleton_axe_ultra_clean_39: -472920763
+      minecraft_skeleton_axe_ultra_clean_4: 1196930292
+      minecraft_skeleton_axe_ultra_clean_40: 920567954
+      minecraft_skeleton_axe_ultra_clean_41: 910565623
+      minecraft_skeleton_axe_ultra_clean_42: -789924463
+      minecraft_skeleton_axe_ultra_clean_43: -822456521
+      minecraft_skeleton_axe_ultra_clean_44: 1189774841
+      minecraft_skeleton_axe_ultra_clean_45: 1818337011
+      minecraft_skeleton_axe_ultra_clean_46: -2125778470
+      minecraft_skeleton_axe_ultra_clean_47: -726852800
+      minecraft_skeleton_axe_ultra_clean_48: 166182144
+      minecraft_skeleton_axe_ultra_clean_49: 1456491855
+      minecraft_skeleton_axe_ultra_clean_5: 321476078
+      minecraft_skeleton_axe_ultra_clean_50: -1116881620
+      minecraft_skeleton_axe_ultra_clean_51: 698023721
+      minecraft_skeleton_axe_ultra_clean_52: 1443892092
+      minecraft_skeleton_axe_ultra_clean_53: 2131413125
+      minecraft_skeleton_axe_ultra_clean_54: 1367178102
+      minecraft_skeleton_axe_ultra_clean_55: -593132188
+      minecraft_skeleton_axe_ultra_clean_56: -434177177
+      minecraft_skeleton_axe_ultra_clean_57: 380172645
+      minecraft_skeleton_axe_ultra_clean_58: 898072944
+      minecraft_skeleton_axe_ultra_clean_59: -1173870300
+      minecraft_skeleton_axe_ultra_clean_6: -1028564514
+      minecraft_skeleton_axe_ultra_clean_60: -2076529459
+      minecraft_skeleton_axe_ultra_clean_7: -762049634
+      minecraft_skeleton_axe_ultra_clean_8: -1638079746
+      minecraft_skeleton_axe_ultra_clean_9: -1696112259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

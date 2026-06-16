@@ -1,0 +1,1038 @@
+fileFormatVersion: 2
+guid: 9fe2e664cd0a1314585407bcc85424cd
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_0
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 970
+        width: 101
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c0b30388b45a7248bd57809d52538d4
+      internalID: -2071094891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 970
+        width: 104
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382c29bd946a44b4f83fc2d72e3fdd5c
+      internalID: -485059801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 969
+        width: 104
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968d49a71fb1d2a449f169b431b1c316
+      internalID: -1420191405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_3
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 969
+        width: 106
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7df9924aeb7444b4db962346b360d54a
+      internalID: 1620488135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 713
+        width: 118
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d17090c4f19efae4f958c22b2b64fb80
+      internalID: 1762654287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_5
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 712
+        width: 131
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9107a80d821669c45952d6d6d26d87c1
+      internalID: -1934890943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_6
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 711
+        width: 103
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51cde5e372bab514f9d2e3c45ac7b3e1
+      internalID: -1069847288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_7
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 711
+        width: 107
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7229185f9f2304ca9f2f5c6f9b4f8d
+      internalID: -1909406304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_8
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 712
+        width: 118
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b8e213bd0c6a3468bcaf69e6ff3a97
+      internalID: 653903605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_9
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 710
+        width: 113
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2216f6affaa7e9940b150b3561e41b1b
+      internalID: 1919289147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_10
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 466
+        width: 155
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9505845381a6664cb8e54288f1a1f0d
+      internalID: 2103338091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_11
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 466
+        width: 151
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199bfd69001c3f944b29b1915f8e92af
+      internalID: 1656857820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_12
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 466
+        width: 175
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca5bd3ad97c5f8488a1447f5bd365ac
+      internalID: 1473737403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 467
+        width: 178
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a822313d9fa58f41b6c2d67644f446e
+      internalID: 988916454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 414
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4963f18e17c415d40a91366876ce9f87
+      internalID: -2058242822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 431
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36112d171fdecd84583c570823b14f5d
+      internalID: -1966798963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_16
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 435
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18955df334d54164b91be312ce9ef201
+      internalID: -758667291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_17
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 426
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2090267e7f25f4084e584fd909f619
+      internalID: -476353786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_18
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 231
+        width: 170
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d955a7ccc376a49a5563ec3751dd12
+      internalID: 1558266196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 421
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b36ef24c1e99042b5e0e2dff2a238f
+      internalID: 1283973792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_20
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 436
+        width: 39
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf222fc86bd13f4e9428ea469a8c613
+      internalID: 2133959983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_21
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 423
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ee4c7d52630c04d9513b9f1c870902
+      internalID: 377918474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_22
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 431
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1692265e1a56a2a44ac97f2af985ae2a
+      internalID: -222163449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_23
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 428
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23acb17ec4603c4da95e98b750a2d8f
+      internalID: -619090580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_24
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 424
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cffe79d48381104589be45595e7aeec
+      internalID: -630286803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_25
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 418
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed84a4b91ce96d41ace713722b1e1ea
+      internalID: 1106122841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 432
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8eb94f53e69cc94491fce59b5f5ff82
+      internalID: -1597753089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_27
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 433
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bae9ff165ef37543b6082024628b9a5
+      internalID: 2104025719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_28
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 414
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b34ad77e4ead24d94bf211bc52261e
+      internalID: 1917619072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 230
+        width: 180
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269a6f8bb240dfe4d8b3ad31112dba6b
+      internalID: -595314623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_30
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 386
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c05fc24687d9ce43a9390ca0ec8679b
+      internalID: -1776916836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_31
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 227
+        width: 181
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5de8d03821063144942a3b63b8ec0fc
+      internalID: -119189741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_32
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 230
+        width: 155
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033e717a6ef9183449a97d8251410425
+      internalID: -1274996841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_33
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 394
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4b0104af21bd547a7f60d255111c98
+      internalID: 1613500833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_34
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 50
+        width: 193
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7281e84888553a44880441af4b6215c4
+      internalID: -1173712153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_35
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 57
+        width: 199
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39b112360696f7b4a9421065e11d7686
+      internalID: -676234653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_36
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 54
+        width: 177
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5b019acb34b6c4290e47d06bfb673d
+      internalID: 34208635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_37
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 65
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7fbd80ea41b75c44a7a138e5a5d2afb
+      internalID: 611334772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_38
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 41
+        width: 221
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ffe76d9092ddb42839662262c8e06a
+      internalID: 1359114158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_39
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 102
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f8c29c3e446f0445b6b1d0191c354ab
+      internalID: 311262423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_40
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 69
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 622b427055736ee4388b50f14e97c183
+      internalID: -2135230040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minecraft_skeleton_axe_transparent_41
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 44
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cd629640063cbd408391b2ac13ac4c0
+      internalID: 1220027554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      minecraft_skeleton_axe_transparent_0: -2071094891
+      minecraft_skeleton_axe_transparent_1: -485059801
+      minecraft_skeleton_axe_transparent_10: 2103338091
+      minecraft_skeleton_axe_transparent_11: 1656857820
+      minecraft_skeleton_axe_transparent_12: 1473737403
+      minecraft_skeleton_axe_transparent_13: 988916454
+      minecraft_skeleton_axe_transparent_14: -2058242822
+      minecraft_skeleton_axe_transparent_15: -1966798963
+      minecraft_skeleton_axe_transparent_16: -758667291
+      minecraft_skeleton_axe_transparent_17: -476353786
+      minecraft_skeleton_axe_transparent_18: 1558266196
+      minecraft_skeleton_axe_transparent_19: 1283973792
+      minecraft_skeleton_axe_transparent_2: -1420191405
+      minecraft_skeleton_axe_transparent_20: 2133959983
+      minecraft_skeleton_axe_transparent_21: 377918474
+      minecraft_skeleton_axe_transparent_22: -222163449
+      minecraft_skeleton_axe_transparent_23: -619090580
+      minecraft_skeleton_axe_transparent_24: -630286803
+      minecraft_skeleton_axe_transparent_25: 1106122841
+      minecraft_skeleton_axe_transparent_26: -1597753089
+      minecraft_skeleton_axe_transparent_27: 2104025719
+      minecraft_skeleton_axe_transparent_28: 1917619072
+      minecraft_skeleton_axe_transparent_29: -595314623
+      minecraft_skeleton_axe_transparent_3: 1620488135
+      minecraft_skeleton_axe_transparent_30: -1776916836
+      minecraft_skeleton_axe_transparent_31: -119189741
+      minecraft_skeleton_axe_transparent_32: -1274996841
+      minecraft_skeleton_axe_transparent_33: 1613500833
+      minecraft_skeleton_axe_transparent_34: -1173712153
+      minecraft_skeleton_axe_transparent_35: -676234653
+      minecraft_skeleton_axe_transparent_36: 34208635
+      minecraft_skeleton_axe_transparent_37: 611334772
+      minecraft_skeleton_axe_transparent_38: 1359114158
+      minecraft_skeleton_axe_transparent_39: 311262423
+      minecraft_skeleton_axe_transparent_4: 1762654287
+      minecraft_skeleton_axe_transparent_40: -2135230040
+      minecraft_skeleton_axe_transparent_41: 1220027554
+      minecraft_skeleton_axe_transparent_5: -1934890943
+      minecraft_skeleton_axe_transparent_6: -1069847288
+      minecraft_skeleton_axe_transparent_7: -1909406304
+      minecraft_skeleton_axe_transparent_8: 653903605
+      minecraft_skeleton_axe_transparent_9: 1919289147
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
